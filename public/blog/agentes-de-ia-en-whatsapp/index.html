@@ -1,0 +1,942 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Agentes de IA en WhatsApp | Continental Media</title>
+  <meta name="description" content="Qué puede hacer hoy un agente de IA en WhatsApp para tu empresa, qué límites todavía tiene, y cómo implementarlo sin arriesgar la relación con tu cliente." />
+  <meta name="theme-color" content="#0a0b0d" />
+  <link rel="alternate" type="application/rss+xml" title="Blog de Continental Media" href="../../blog/rss.xml" />
+
+  <link rel="icon" href="../../favicon.ico" sizes="32x32" />
+  <link rel="icon" href="../../favicon-16x16.png" sizes="16x16" type="image/png" />
+  <link rel="icon" href="../../favicon-32x32.png" sizes="32x32" type="image/png" />
+  <link rel="icon" href="../../favicon-48x48.png" sizes="48x48" type="image/png" />
+  <link rel="icon" href="../../favicon-96x96.png" sizes="96x96" type="image/png" />
+  <link rel="icon" href="../../favicon-192x192.png" sizes="192x192" type="image/png" />
+  <link rel="apple-touch-icon" href="../../apple-touch-icon.png" />
+  <link rel="apple-touch-icon" sizes="120x120" href="../../apple-touch-icon-120x120.png" />
+  <link rel="apple-touch-icon" sizes="152x152" href="../../apple-touch-icon-152x152.png" />
+  <link rel="apple-touch-icon" sizes="167x167" href="../../apple-touch-icon-167x167.png" />
+  <link rel="manifest" href="../../site.webmanifest" />
+
+  <link rel="canonical" href="https://continentalmedia.com.mx/blog/agentes-de-ia-en-whatsapp/" />
+
+  <!-- Open Graph / Twitter Card — see scripts/lib/seo-meta.mjs -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Continental Media" />
+  <meta property="og:locale" content="es_MX" />
+  <meta property="og:url" content="https://continentalmedia.com.mx/blog/agentes-de-ia-en-whatsapp/" />
+  <meta property="og:title" content="Agentes de IA en WhatsApp | Continental Media" />
+  <meta property="og:description" content="Qué puede hacer hoy un agente de IA en WhatsApp para tu empresa, qué límites todavía tiene, y cómo implementarlo sin arriesgar la relación con tu cliente." />
+  <meta property="og:image" content="https://continentalmedia.com.mx/assets/images/blog/og/agentes-de-ia-en-whatsapp.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Continental Media — Marketing, comunicación y RP potenciada por IA" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Agentes de IA en WhatsApp | Continental Media" />
+  <meta name="twitter:description" content="Qué puede hacer hoy un agente de IA en WhatsApp para tu empresa, qué límites todavía tiene, y cómo implementarlo sin arriesgar la relación con tu cliente." />
+  <meta name="twitter:image" content="https://continentalmedia.com.mx/assets/images/blog/og/agentes-de-ia-en-whatsapp.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="../../assets/css/tokens.css" />
+  <link rel="stylesheet" href="../../blocks/site-header/site-header.css" />
+  <link rel="stylesheet" href="../../blocks/blog-card/blog-card.css" />
+  <link rel="stylesheet" href="../../blocks/blog-article/blog-article.css" />
+  <link rel="stylesheet" href="../../blocks/footer/footer.css" />
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Continental Media",
+  "url": "https://continentalmedia.com.mx/",
+  "logo": "https://continentalmedia.com.mx/assets/images/continental-media-logo-white.png",
+  "description": "Agencia de marketing, comunicación y relaciones públicas potenciada por Inteligencia Artificial, con presencia en Veracruz y Querétaro.",
+  "email": "contacto@continentalmedia.com.mx",
+  "telephone": "+52-229-210-0926",
+  "sameAs": [
+    "https://www.facebook.com/ContinentalMkt/",
+    "https://www.instagram.com/continental_mkt/",
+    "https://www.youtube.com/channel/UCcsRE-pEJrz0B2Ain6gqWow",
+    "https://mx.linkedin.com/company/continentalmkt"
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Inicio",
+      "item": "https://continentalmedia.com.mx/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://continentalmedia.com.mx/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Agentes de IA en WhatsApp: promesas, límites y casos reales para empresas",
+      "item": "https://continentalmedia.com.mx/blog/agentes-de-ia-en-whatsapp/"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://continentalmedia.com.mx/blog/agentes-de-ia-en-whatsapp/"
+  },
+  "headline": "Agentes de IA en WhatsApp: promesas, límites y casos reales para empresas",
+  "description": "Qué puede hacer hoy un agente de IA en WhatsApp para tu empresa, qué límites todavía tiene, y cómo implementarlo sin arriesgar la relación con tu cliente.",
+  "image": "https://continentalmedia.com.mx/assets/images/blog/og/agentes-de-ia-en-whatsapp.jpg",
+  "datePublished": "2026-12-22",
+  "dateModified": "2026-12-22",
+  "articleSection": "IA aplicada al marketing",
+  "keywords": "agentes de ia en whatsapp, chatbot de whatsapp con ia, ia generativa en atención al cliente",
+  "wordCount": 860,
+  "inLanguage": "es-MX",
+  "author": {
+    "@type": "Person",
+    "name": "Rafael Aguirre",
+    "url": "https://continentalmedia.com.mx/nosotros.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Continental Media",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://continentalmedia.com.mx/assets/images/continental-media-logo-white.png"
+    }
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿Qué diferencia hay entre un chatbot de reglas y un agente de IA en WhatsApp?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Un chatbot de reglas responde solo a palabras clave o botones predefinidos — si el mensaje no coincide exactamente con lo que programaste, no sabe qué hacer. Un agente de IA generativa entiende la intención detrás del mensaje aunque esté escrito de forma distinta cada vez, mantiene contexto durante la conversación y puede responder preguntas que no se anticiparon de antemano, no solo seguir un árbol de opciones fijo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Un agente de IA en WhatsApp puede reemplazar a mi equipo de atención al cliente?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No, y no es el objetivo correcto. Lo que hace bien hoy es absorber el volumen de primer nivel — preguntas frecuentes, calificación inicial de un lead, agendar una cita — para que tu equipo dedique su tiempo a las conversaciones que sí necesitan negociación, criterio o manejo de una situación delicada. El agente debe poder escalar a una persona en cualquier momento, no cerrar la puerta a esa opción."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué riesgos tiene usar IA generativa en la atención a clientes por WhatsApp?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "El principal es que el sistema responda con seguridad algo incorrecto —una fecha, un precio, una política— sin que nadie lo detecte a tiempo. También existe el riesgo de que el agente se quede dando vueltas ante una intención ambigua o una queja que requiere empatía real, en lugar de reconocer sus límites y escalar. Por eso conviene lanzarlo primero en un alcance acotado y con supervisión activa, no en toda la conversación de la marca desde el día uno."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Necesito la API oficial de WhatsApp Business para usar un agente de IA?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, para un uso empresarial serio. La API de WhatsApp Business (Cloud API) es la vía oficial para automatizar conversaciones a escala, e impone reglas específicas: fuera de una ventana de 24 horas desde el último mensaje del cliente, solo se pueden enviar plantillas de mensaje previamente aprobadas por Meta. Cualquier implementación de un agente de IA en WhatsApp tiene que diseñarse respetando esa ventana y esas plantillas, no como si fuera un chat sin restricciones."
+      }
+    }
+  ]
+}
+  </script>
+
+  <style>
+    * { box-sizing: border-box; }
+    html { color-scheme: dark; }
+    body {
+      margin: 0;
+      background: var(--cm-color-bg);
+      font-family: var(--cm-font-body);
+    }
+  </style>
+</head>
+<body>
+  <!-- ===== SITE HEADER BLOCK — see public/blocks/site-header/ for the canonical source ===== -->
+  <!--
+    CONTINENTAL MEDIA — SITE HEADER BLOCK (canonical source)
+    THESIS: the menu must always be one tap away — extracted from the home
+      hero (where it used to live as position:absolute, scrolling away with
+      it) into its own page-agnostic, always-reachable component.
+    OWN-WORLD: same near-black ground, same restrained blue accent, same
+      Space Grotesk display / Inter body pairing as every other block on
+      the site. The bar and the full-screen expandable menu are the exact
+      same markup/behavior the home hero shipped with (numbered links,
+      dividers, spotlight-dim-on-hover, social icons, hamburger-to-X morph)
+      — only namespaced and relocated, not redesigned.
+    FORM: position:fixed at all times (never absolute), so it survives
+      scroll on every page. Two visual states, both driven by
+      site-header.js:
+        - Default (home, at the very top): transparent bar over the hero
+          video, exactly as before.
+        - .is-scrolled (added once scrollY passes a small threshold): the
+          bar gets a solid/blurred dark background, tighter padding, and a
+          smaller logo — added via a class, not a position:absolute ->
+          fixed swap, so there is no layout jump at the transition.
+        - .cm-site-header--solid (set in markup, not by scroll): interior
+          pages without a hero video — like this one, which has no photo/
+          video to sit transparently over — get the same solid/compact
+          treatment permanently, from first paint, instead of starting
+          transparent over a background that can't guarantee contrast.
+    ACCESSIBILITY: the skip link targets #main-content (a landmark present
+      on every page that uses this header), not a hero-specific heading id,
+      so it works unmodified everywhere this block is used. Full-screen nav
+      is a disclosure (not a modal): Escape closes it, background scroll is
+      locked while open, first link receives focus on open, focus returns
+      to the toggle on close. See site-header.js's own header comment for
+      the rest.
+
+    USAGE — canonical source for this block. To use it on a page:
+      1. Link assets/css/tokens.css, then blocks/site-header/site-header.css.
+      2. Copy the <header class="cm-site-header"> markup below as the very
+         first element inside <body>, before any other section. Add the
+         `cm-site-header--solid` modifier class for interior pages that
+         don't have a full-bleed video/photo hero to overlay transparently.
+      3. Load blocks/site-header/site-header.js as a module (drives the
+         menu disclosure and the scroll-triggered .is-scrolled toggle).
+    Asset paths are root-relative (no leading slash), matching every other
+    block on the site.
+  -->
+  <header class="cm-site-header cm-site-header--solid" data-cm-site-header>
+    <a class="cm-site-header__skip" href="#main-content">Saltar al contenido</a>
+
+    <div class="cm-site-header__bar">
+      <a class="cm-site-header__logo-link" href="../../index.html" aria-label="Continental Media — ir al inicio">
+        <img
+          class="cm-site-header__logo"
+          src="../../assets/images/continental-media-logo-white.png"
+          alt="Continental Media"
+          width="380"
+          height="151"
+        />
+      </a>
+
+      <button
+        type="button"
+        class="cm-site-header__menu-toggle"
+        data-cm-site-header-menu-toggle
+        aria-expanded="false"
+        aria-controls="cm-site-header-nav"
+        aria-label="Abrir menú"
+      >
+        <span class="cm-site-header__menu-icon" aria-hidden="true">
+          <span class="cm-site-header__menu-bar"></span>
+          <span class="cm-site-header__menu-bar"></span>
+          <span class="cm-site-header__menu-bar"></span>
+        </span>
+        <span class="cm-site-header__menu-label" data-cm-site-header-menu-label>Menú</span>
+      </button>
+    </div>
+
+    <nav
+      class="cm-site-header__nav"
+      id="cm-site-header-nav"
+      data-cm-site-header-nav
+      aria-label="Menú principal"
+      hidden
+    >
+      <div class="cm-site-header__nav-inner">
+        <ol class="cm-site-header__nav-list">
+          <li class="cm-site-header__nav-item">
+            <a href="../../index.html#top">
+              <span class="cm-site-header__nav-index">01</span>
+              <span class="cm-site-header__nav-text">Inicio</span>
+              <svg class="cm-site-header__nav-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" /></svg>
+            </a>
+          </li>
+          <li class="cm-site-header__nav-item">
+            <a href="../../nosotros.html">
+              <span class="cm-site-header__nav-index">02</span>
+              <span class="cm-site-header__nav-text">Nosotros</span>
+              <svg class="cm-site-header__nav-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" /></svg>
+            </a>
+          </li>
+          <li class="cm-site-header__nav-item">
+            <a href="../../index.html#servicios">
+              <span class="cm-site-header__nav-index">03</span>
+              <span class="cm-site-header__nav-text">Servicios</span>
+              <svg class="cm-site-header__nav-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" /></svg>
+            </a>
+          </li>
+          <li class="cm-site-header__nav-item">
+            <a href="../../proyectos/">
+              <span class="cm-site-header__nav-index">04</span>
+              <span class="cm-site-header__nav-text">Proyectos</span>
+              <svg class="cm-site-header__nav-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" /></svg>
+            </a>
+          </li>
+          <li class="cm-site-header__nav-item">
+            <a href="../../blog/">
+              <span class="cm-site-header__nav-index">05</span>
+              <span class="cm-site-header__nav-text">Blog</span>
+              <svg class="cm-site-header__nav-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" /></svg>
+            </a>
+          </li>
+          <li class="cm-site-header__nav-item">
+            <a href="../../contacto.html">
+              <span class="cm-site-header__nav-index">06</span>
+              <span class="cm-site-header__nav-text">Contacto</span>
+              <svg class="cm-site-header__nav-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" /></svg>
+            </a>
+          </li>
+        </ol>
+
+        <div class="cm-site-header__nav-aside">
+          <p class="cm-site-header__nav-tagline">
+            La Inteligencia Artificial no reemplaza tu equipo, lo multiplica.
+          </p>
+
+          <div class="cm-site-header__nav-social">
+            <span class="cm-site-header__nav-social-label">Síguenos</span>
+            <ul class="cm-site-header__nav-social-list">
+              <li>
+                <a
+                  href="https://www.facebook.com/ContinentalMkt/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Continental Media en Facebook (abre en una pestaña nueva)"
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="12" cy="12" r="9" />
+                    <path d="M13.5 21v-7.2h2.1l.3-2.5h-2.4V9.6c0-.7.2-1.2 1.2-1.2h1.3V6.1c-.3 0-1.3-.1-2.1-.1-2.1 0-3.3 1.2-3.3 3.5v1.9H8.5v2.5h2.1V21" />
+                  </svg>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://www.instagram.com/continental_mkt/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Continental Media en Instagram (abre en una pestaña nueva)"
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="3.5" y="3.5" width="17" height="17" rx="4.5" />
+                    <circle cx="12" cy="12" r="4.2" />
+                    <circle class="cm-site-header__nav-social-dot" cx="16.9" cy="7.1" r="0.6" />
+                  </svg>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://www.youtube.com/channel/UCcsRE-pEJrz0B2Ain6gqWow"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Continental Media en YouTube (abre en una pestaña nueva)"
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="2.5" y="5.5" width="19" height="13" rx="3.5" />
+                    <path class="cm-site-header__nav-social-dot" d="M10.3 9.3 15.4 12 10.3 14.7Z" />
+                  </svg>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://mx.linkedin.com/company/continentalmkt"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Continental Media en LinkedIn (abre en una pestaña nueva)"
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="3.5" y="3.5" width="17" height="17" rx="3.5" />
+                    <circle class="cm-site-header__nav-social-dot" cx="7.7" cy="8.3" r="1" />
+                    <path d="M7.7 11.2V17" />
+                    <path d="M11.6 17v-3.6c0-1.3.8-2.1 1.9-2.1s1.8.8 1.8 2.1V17M11.6 17v-5.5" />
+                  </svg>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <p class="cm-site-header__nav-copyright">© 2026 Continental Media</p>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <!-- ===== /SITE HEADER BLOCK ===== -->
+
+  <main id="main-content" tabindex="-1">
+<article class="cm-blog-article" data-cm-blog-article style="--cm-blog-article-bg:#e7e2d9;--cm-blog-article-fg:#17161b;--cm-blog-article-accent:#17161b">
+  <noscript>
+    <style>
+      [data-cm-blog-article] [data-cm-blog-article-reveal] {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    </style>
+  </noscript>
+
+  <header class="cm-blog-article__hero">
+    <div class="cm-blog-article__hero-inner" data-cm-blog-article-reveal>
+      <nav class="cm-blog-article__breadcrumbs" aria-label="Ruta de navegación">
+        <ol>
+          <li><a href="../../blog/">Blog</a></li>
+          <li><a href="../../blog/categoria/ia-marketing/">IA aplicada al marketing</a></li>
+          <li aria-current="page">Agentes de IA en WhatsApp: promesas, límites y casos reales para empresas</li>
+        </ol>
+      </nav>
+
+      <span class="cm-blog-article__badge">Artículo</span>
+
+      <h1 class="cm-blog-article__title">Agentes de IA en WhatsApp: promesas, límites y casos reales para empresas</h1>
+      <p class="cm-blog-article__subtitle">El chatbot de reglas de WhatsApp que solo entendía tres palabras clave quedó atrás. Esto es lo que un agente de IA en WhatsApp puede hacer hoy, lo que todavía no, y cómo decidir si tu empresa está lista.</p>
+
+      <div class="cm-blog-article__byline">
+        <img
+          class="cm-blog-article__byline-avatar"
+          src="../../assets/images/blog/authors/rafael-aguirre.webp"
+          alt=""
+          width="64"
+          height="64"
+          loading="eager"
+          decoding="async"
+        />
+        <span class="cm-blog-article__byline-text">
+          <span class="cm-blog-article__byline-name">Rafael Aguirre</span>
+          <span class="cm-blog-article__byline-role">Fundador y Director General</span>
+        </span>
+      </div>
+
+      <p class="cm-blog-article__dates">
+        Publicado el 22 de diciembre de 2026 · Actualizado el 22 de diciembre de 2026 · 4 min de lectura
+      </p>
+    </div>
+  </header>
+
+  <div class="cm-blog-article__paper">
+    <div class="cm-blog-article__summary" data-cm-blog-article-reveal>
+      <h2 class="cm-blog-article__summary-title">En pocas palabras</h2>
+      <ul class="cm-blog-article__summary-list">
+      <li>Los chatbots de reglas respondían solo a palabras clave exactas; un agente de IA en WhatsApp entiende la intención detrás del mensaje, aunque esté escrito distinto cada vez.</li>
+      <li>Los casos de uso más maduros hoy son atención al cliente de primer nivel, calificación de leads y agendamiento — no la venta completa sin intervención humana.</li>
+      <li>Sigue habiendo límites reales: errores con intenciones ambiguas, pérdida de contexto entre conversaciones y la necesidad de poder escalar a una persona en cualquier momento.</li>
+      <li>Implementarlo bien depende menos de la tecnología y más de definir un alcance claro y dejar siempre una salida hacia atención humana.</li>
+      </ul>
+    </div>
+
+
+    <div class="cm-blog-article__layout">
+    <aside class="cm-blog-article__toc">
+      <nav aria-label="En este artículo">
+        <div class="cm-blog-article__toc-card">
+          <p class="cm-blog-article__toc-title">En este artículo</p>
+          <ol class="cm-blog-article__toc-list">
+          <li>
+            <a href="#de-los-chatbots-de-reglas-a-los-agentes-con-ia-en-whatsapp">
+              <span class="cm-blog-article__toc-num" style="--cm-blog-article-bg:#e7e2d9;--cm-blog-article-fg:#17161b">01</span>
+              <span class="cm-blog-article__toc-label">De los chatbots de reglas a los agentes con IA en WhatsApp</span>
+            </a>
+          </li>
+          <li>
+            <a href="#que-puede-hacer-hoy-un-agente-de-ia-en-whatsapp-casos-reales">
+              <span class="cm-blog-article__toc-num" style="--cm-blog-article-bg:#e7e2d9;--cm-blog-article-fg:#17161b">02</span>
+              <span class="cm-blog-article__toc-label">Qué puede hacer hoy un agente de IA en WhatsApp (casos reales)</span>
+            </a>
+          </li>
+          <li>
+            <a href="#que-limites-todavia-tiene-y-por-que-hay-que-ser-honestos-sobre-ellos">
+              <span class="cm-blog-article__toc-num" style="--cm-blog-article-bg:#e7e2d9;--cm-blog-article-fg:#17161b">03</span>
+              <span class="cm-blog-article__toc-label">Qué límites todavía tiene — y por qué hay que ser honestos sobre ellos</span>
+            </a>
+          </li>
+          <li>
+            <a href="#riesgos-y-buenas-practicas-para-implementarlo-en-tu-empresa">
+              <span class="cm-blog-article__toc-num" style="--cm-blog-article-bg:#e7e2d9;--cm-blog-article-fg:#17161b">04</span>
+              <span class="cm-blog-article__toc-label">Riesgos y buenas prácticas para implementarlo en tu empresa</span>
+            </a>
+          </li>
+          <li>
+            <a href="#como-decidir-si-tu-empresa-esta-lista-para-un-agente-de-ia-en-whatsapp">
+              <span class="cm-blog-article__toc-num" style="--cm-blog-article-bg:#e7e2d9;--cm-blog-article-fg:#17161b">05</span>
+              <span class="cm-blog-article__toc-label">Cómo decidir si tu empresa está lista para un agente de IA en WhatsApp</span>
+            </a>
+          </li>
+          <li>
+            <a href="#el-agente-no-reemplaza-la-conversacion-la-hace-posible-mas-seguido">
+              <span class="cm-blog-article__toc-num" style="--cm-blog-article-bg:#e7e2d9;--cm-blog-article-fg:#17161b">06</span>
+              <span class="cm-blog-article__toc-label">El agente no reemplaza la conversación — la hace posible más seguido</span>
+            </a>
+          </li>
+          </ol>
+        </div>
+      </nav>
+    </aside>
+
+      <div class="cm-blog-article__content">
+        <div class="cm-blog-article__body">
+<h2 id="de-los-chatbots-de-reglas-a-los-agentes-con-ia-en-whatsapp">De los chatbots de reglas a los agentes con IA en WhatsApp</h2>
+<p>Durante años, &quot;chatbot de WhatsApp&quot; significó una misma experiencia frustrante: un menú de opciones numeradas, una lista corta de palabras clave que el sistema reconocía, y un mensaje de &quot;no entendí tu solicitud&quot; en cuanto alguien escribía la pregunta de una forma que el programador no anticipó. Esos chatbots de reglas seguían, literalmente, un árbol de decisiones fijo — fuera de ese árbol, no había respuesta posible.</p>
+<p>Lo que cambió con la llegada de la IA generativa a estos sistemas es la capacidad de entender la intención detrás de un mensaje, no solo su texto exacto. Un agente de IA en WhatsApp puede recibir la misma pregunta escrita de cinco formas distintas —con errores de ortografía, en otro orden, con información de más— y responder de forma coherente a las cinco, porque no está buscando una coincidencia literal: está interpretando qué necesita la persona.</p>
+<h2 id="que-puede-hacer-hoy-un-agente-de-ia-en-whatsapp-casos-reales">Qué puede hacer hoy un agente de IA en WhatsApp (casos reales)</h2>
+<p>Los usos más maduros hoy no son los más ambiciosos, sino los más acotados y medibles:</p>
+<ul>
+<li><strong>Atención al cliente de primer nivel</strong>, disponible fuera de horario de oficina: responder preguntas frecuentes sobre horarios, ubicación, políticas de devolución o estado de un pedido, sin que la persona tenga que esperar hasta el día hábil siguiente.</li>
+<li><strong>Calificación inicial de leads</strong>: hacer las primeras preguntas que normalmente haría un vendedor —presupuesto, necesidad, urgencia— antes de pasar la conversación a una persona, para que esa persona entre ya con contexto en lugar de empezar de cero.</li>
+<li><strong>Agendamiento de citas y recordatorios</strong>: coordinar fecha y hora para una consulta, una demostración o un servicio, incluyendo el recordatorio automático antes de la cita.</li>
+<li><strong>Seguimiento post-venta de rutina</strong>: confirmar que un producto llegó bien, recordar una fecha de mantenimiento o renovación, o reactivar una conversación que quedó inconclusa.</li>
+</ul>
+<p>Lo que todos estos casos tienen en común es que son tareas de alto volumen y relativamente bajo riesgo si algo sale regular — exactamente el tipo de trabajo que conviene automatizar primero.</p>
+<h2 id="que-limites-todavia-tiene-y-por-que-hay-que-ser-honestos-sobre-ellos">Qué límites todavía tiene — y por qué hay que ser honestos sobre ellos</h2>
+<p>Un agente de IA en WhatsApp puede sonar seguro al responder algo incorrecto, con la misma confianza que al responder algo correcto. Ese es el límite más importante: el sistema no sabe, por sí solo, si lo que está diciendo es verdad — necesita estar conectado a información real y actualizada del negocio (precios, inventario, políticas vigentes), y aun así puede equivocarse ante una pregunta mal planteada o ambigua.</p>
+<p>También pierde algo que un vendedor o un agente humano manejan con naturalidad: leer cuándo una conversación necesita empatía real, no una respuesta generada — una queja, una situación delicada, una negociación. Y, como cualquier sistema automatizado, puede quedarse dando vueltas ante una intención que no reconoce, en lugar de admitir sus límites. Por eso, la posibilidad de escalar a una persona en cualquier momento de la conversación no es un detalle técnico — es, probablemente, el requisito más importante de todo el diseño.</p>
+<h2 id="riesgos-y-buenas-practicas-para-implementarlo-en-tu-empresa">Riesgos y buenas prácticas para implementarlo en tu empresa</h2>
+<p>Antes de automatizar toda la conversación de tu marca en WhatsApp, conviene seguir un orden:</p>
+<ol>
+<li><strong>Define un alcance acotado primero</strong> — un solo caso de uso (por ejemplo, agendamiento de citas), no toda la atención al cliente de golpe.</li>
+<li><strong>Deja siempre una salida clara hacia una persona real</strong>, visible desde el primer mensaje del agente, no escondida varios intercambios después.</li>
+<li><strong>Conecta el agente a información real y vigente del negocio</strong> — precios, inventario, políticas — en lugar de dejarlo responder solo con conocimiento general.</li>
+<li><strong>Respeta las reglas de la plataforma</strong>: fuera de la ventana de 24 horas desde el último mensaje del cliente, la API de WhatsApp Business solo permite enviar plantillas de mensaje previamente aprobadas por Meta, no texto libre.</li>
+<li><strong>Supervisa las primeras semanas de cerca</strong>, revisando conversaciones reales para detectar errores o intenciones mal resueltas antes de ampliar el alcance.</li>
+</ol>
+<h2 id="como-decidir-si-tu-empresa-esta-lista-para-un-agente-de-ia-en-whatsapp">Cómo decidir si tu empresa está lista para un agente de IA en WhatsApp</h2>
+<p>La pregunta que mejor separa a una empresa lista de una que todavía no lo está no es &quot;¿tenemos el presupuesto?&quot;, sino &quot;¿tenemos un caso de uso específico, medible, y con información del negocio ya organizada para conectarlo?&quot;. Una empresa que recibe muchas preguntas repetidas sobre lo mismo —horarios, precios, disponibilidad— tiene un caso de uso claro desde el día uno. Una empresa que todavía no tiene esa información sistematizada en ningún lado probablemente necesita ese paso primero, antes de automatizar la conversación alrededor de ella.</p>
+<h2 id="el-agente-no-reemplaza-la-conversacion-la-hace-posible-mas-seguido">El agente no reemplaza la conversación — la hace posible más seguido</h2>
+<p>El patrón se repite con cada nueva aplicación de IA en marketing y atención al cliente: la herramienta no sustituye el criterio humano, lo hace disponible con más frecuencia, en más conversaciones, a cualquier hora. Un agente de IA en WhatsApp bien implementado no le quita a tu cliente la posibilidad de hablar con una persona — le da una respuesta inmediata cuando no la necesita, y la mantiene disponible para cuando sí.</p>
+
+        </div>
+
+
+      <section class="cm-blog-article__faqs" aria-labelledby="cm-blog-article-faqs-heading">
+        <h2 id="cm-blog-article-faqs-heading">Preguntas frecuentes</h2>
+        <details class="cm-blog-article__faq">
+          <summary>¿Qué diferencia hay entre un chatbot de reglas y un agente de IA en WhatsApp?</summary>
+          <p>Un chatbot de reglas responde solo a palabras clave o botones predefinidos — si el mensaje no coincide exactamente con lo que programaste, no sabe qué hacer. Un agente de IA generativa entiende la intención detrás del mensaje aunque esté escrito de forma distinta cada vez, mantiene contexto durante la conversación y puede responder preguntas que no se anticiparon de antemano, no solo seguir un árbol de opciones fijo.</p>
+        </details>
+        <details class="cm-blog-article__faq">
+          <summary>¿Un agente de IA en WhatsApp puede reemplazar a mi equipo de atención al cliente?</summary>
+          <p>No, y no es el objetivo correcto. Lo que hace bien hoy es absorber el volumen de primer nivel — preguntas frecuentes, calificación inicial de un lead, agendar una cita — para que tu equipo dedique su tiempo a las conversaciones que sí necesitan negociación, criterio o manejo de una situación delicada. El agente debe poder escalar a una persona en cualquier momento, no cerrar la puerta a esa opción.</p>
+        </details>
+        <details class="cm-blog-article__faq">
+          <summary>¿Qué riesgos tiene usar IA generativa en la atención a clientes por WhatsApp?</summary>
+          <p>El principal es que el sistema responda con seguridad algo incorrecto —una fecha, un precio, una política— sin que nadie lo detecte a tiempo. También existe el riesgo de que el agente se quede dando vueltas ante una intención ambigua o una queja que requiere empatía real, en lugar de reconocer sus límites y escalar. Por eso conviene lanzarlo primero en un alcance acotado y con supervisión activa, no en toda la conversación de la marca desde el día uno.</p>
+        </details>
+        <details class="cm-blog-article__faq">
+          <summary>¿Necesito la API oficial de WhatsApp Business para usar un agente de IA?</summary>
+          <p>Sí, para un uso empresarial serio. La API de WhatsApp Business (Cloud API) es la vía oficial para automatizar conversaciones a escala, e impone reglas específicas: fuera de una ventana de 24 horas desde el último mensaje del cliente, solo se pueden enviar plantillas de mensaje previamente aprobadas por Meta. Cualquier implementación de un agente de IA en WhatsApp tiene que diseñarse respetando esa ventana y esas plantillas, no como si fuera un chat sin restricciones.</p>
+        </details>
+      </section>
+
+        <div class="cm-blog-article__service-cta">
+          <p class="cm-blog-article__service-cta-text">¿Quieres que te ayudemos a implementarlo?</p>
+          <a class="cm-blog-article__service-cta-link" href="../../servicios/ai-marketing-solutions/">
+            Conoce AI Marketing Solutions
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M9 7h8v8" /></svg>
+          </a>
+        </div>
+
+        <div class="cm-blog-article__author-box">
+          <img
+            class="cm-blog-article__author-box-avatar"
+            src="../../assets/images/blog/authors/rafael-aguirre.webp"
+            alt=""
+            width="96"
+            height="96"
+            loading="lazy"
+            decoding="async"
+          />
+          <div class="cm-blog-article__author-box-text">
+            <p class="cm-blog-article__author-box-label">Escrito por</p>
+            <p class="cm-blog-article__author-box-name">Rafael Aguirre</p>
+            <p class="cm-blog-article__author-box-bio">Fundador y director de Continental Media. Más de 25 años de experiencia en marketing digital y comunicación, ayudando a marcas a conectar con sus audiencias en cada etapa de su crecimiento.</p>
+            <a class="cm-blog-article__author-box-link" href="../../nosotros.html">Conoce al equipo</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section class="cm-blog-article__related" aria-labelledby="cm-blog-article-related-heading">
+    <div class="cm-blog-article__related-inner">
+      <h2 class="cm-blog-article__related-title" id="cm-blog-article-related-heading">Te puede interesar</h2>
+<ul class="cm-blog-card-grid">
+  <li class="cm-blog-card-item" data-cm-blog-card-kind="articulo">
+    <a
+      class="cm-blog-card"
+      href="../../blog/seo-en-la-era-de-la-busqueda-con-ia/"
+      style="--cm-blog-card-bg:#e7e2d9;--cm-blog-card-fg:#17161b"
+      aria-label="Leer el artículo: SEO en la era de la búsqueda con IA: AI Overviews, GEO y qué hacer con tu marca — IA aplicada al marketing"
+    >
+      <span class="cm-blog-card__top">
+        <span class="cm-blog-card__badge cm-blog-card__badge--type">Artículo</span>
+        <span class="cm-blog-card__badge cm-blog-card__badge--meta">5 min de lectura</span>
+      </span>
+      <span class="cm-blog-card__number">03</span>
+      <span class="cm-blog-card__body">
+        <span class="cm-blog-card__category">IA aplicada al marketing</span>
+        <span class="cm-blog-card__title">SEO en la era de la búsqueda con IA: AI Overviews, GEO y qué hacer con tu marca</span>
+        <span class="cm-blog-card__excerpt">La búsqueda ya no termina en una lista de diez enlaces azules. Esto es lo que cambió con los AI Overviews y los asistentes conversacionales, qué es el GEO, y qué sí depende de tu marca.</span>
+        <span class="cm-blog-card__footer">
+          <span class="cm-blog-card__author">
+            <img
+              class="cm-blog-card__author-avatar"
+              src="../../assets/images/blog/authors/pepe-bermudez.webp"
+              alt=""
+              width="64"
+              height="64"
+              loading="lazy"
+              decoding="async"
+            />
+            <span class="cm-blog-card__author-name">Pepe Bermúdez</span>
+          </span>
+          <span class="cm-blog-card__date">11 nov 2026</span>
+        </span>
+        <span class="cm-blog-card__cta">
+          Leer el artículo
+          <svg class="cm-blog-card__cta-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M7 17 17 7M9 7h8v8" />
+          </svg>
+        </span>
+      </span>
+    </a>
+  </li>
+  <li class="cm-blog-card-item" data-cm-blog-card-kind="articulo">
+    <a
+      class="cm-blog-card"
+      href="../../blog/ia-en-el-marketing-2026/"
+      style="--cm-blog-card-bg:#e7e2d9;--cm-blog-card-fg:#17161b"
+      aria-label="Leer el artículo: IA en el marketing 2026: lo que cambió y lo que sigue siendo humano — IA aplicada al marketing"
+    >
+      <span class="cm-blog-card__top">
+        <span class="cm-blog-card__badge cm-blog-card__badge--type">Artículo</span>
+        <span class="cm-blog-card__badge cm-blog-card__badge--meta">4 min de lectura</span>
+      </span>
+      <span class="cm-blog-card__number">05</span>
+      <span class="cm-blog-card__body">
+        <span class="cm-blog-card__category">IA aplicada al marketing</span>
+        <span class="cm-blog-card__title">IA en el marketing 2026: lo que cambió y lo que sigue siendo humano</span>
+        <span class="cm-blog-card__excerpt">La inteligencia artificial dejó de ser un experimento y se volvió infraestructura básica de marketing. Esto es lo que de verdad cambió en 2026 — y lo que todavía depende por completo de tu equipo.</span>
+        <span class="cm-blog-card__footer">
+          <span class="cm-blog-card__author">
+            <img
+              class="cm-blog-card__author-avatar"
+              src="../../assets/images/blog/authors/pepe-bermudez.webp"
+              alt=""
+              width="64"
+              height="64"
+              loading="lazy"
+              decoding="async"
+            />
+            <span class="cm-blog-card__author-name">Pepe Bermúdez</span>
+          </span>
+          <span class="cm-blog-card__date">19 oct 2026</span>
+        </span>
+        <span class="cm-blog-card__cta">
+          Leer el artículo
+          <svg class="cm-blog-card__cta-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M7 17 17 7M9 7h8v8" />
+          </svg>
+        </span>
+      </span>
+    </a>
+  </li>
+  <li class="cm-blog-card-item" data-cm-blog-card-kind="guia">
+    <a
+      class="cm-blog-card"
+      href="../../blog/calendario-de-contenido-redes-sociales/"
+      style="--cm-blog-card-bg:#1b1d22;--cm-blog-card-fg:#edebe4"
+      aria-label="Leer la guía: Cómo crear un calendario de contenido para redes sociales (con plantilla de 12 meses) — Redes sociales y comunidad"
+    >
+      <span class="cm-blog-card__top">
+        <span class="cm-blog-card__badge cm-blog-card__badge--type">Guía</span>
+        <span class="cm-blog-card__badge cm-blog-card__badge--meta">Incluye PDF</span>
+      </span>
+      <span class="cm-blog-card__number">02</span>
+      <span class="cm-blog-card__body">
+        <span class="cm-blog-card__category">Redes sociales y comunidad</span>
+        <span class="cm-blog-card__title">Cómo crear un calendario de contenido para redes sociales (con plantilla de 12 meses)</span>
+        <span class="cm-blog-card__excerpt">Un calendario de contenido no es una lista de fechas para publicar — es la herramienta que evita que tus redes sociales dependan de la inspiración de último momento. Guía paso a paso, con plantilla de 12 meses.</span>
+        <span class="cm-blog-card__footer">
+          <span class="cm-blog-card__author">
+            <img
+              class="cm-blog-card__author-avatar"
+              src="../../assets/images/blog/authors/rafael-aguirre.webp"
+              alt=""
+              width="64"
+              height="64"
+              loading="lazy"
+              decoding="async"
+            />
+            <span class="cm-blog-card__author-name">Rafael Aguirre</span>
+          </span>
+          <span class="cm-blog-card__date">12 nov 2026</span>
+        </span>
+        <span class="cm-blog-card__cta">
+          Leer la guía
+          <svg class="cm-blog-card__cta-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M7 17 17 7M9 7h8v8" />
+          </svg>
+        </span>
+      </span>
+    </a>
+  </li>
+</ul>
+    </div>
+  </section>
+</article>
+  </main>
+
+  <!-- ===== FOOTER — see public/blocks/footer/ for the canonical source ===== -->
+  <!--
+    CONTINENTAL MEDIA — GLOBAL FOOTER BLOCK (canonical source)
+    THESIS: the site's one constant reference zone — and, since the 2026
+      redesign, its final conversion moment too. Every page ends here, so
+      it does two jobs in sequence: close with intent (a real "talk to us"
+      beat, not a mid-pivot into silence) and then orient ("where else can
+      I go") without competing with whatever content sits above it. Dark
+      ground (--cm-color-bg, the same near-black as the hero) gives the
+      home page a deliberate light-to-dark close right after Contacto's
+      light "trust seal" background.
+    FORM: a closing CTA band (eyebrow, headline, one primary button to
+      contacto.html) above a thin divider, then 5 columns (Identidad,
+      Sitio, Servicios, Proyectos recientes, Contacto), then one more
+      thin-divider bottom bar (copyright + legal placeholders). Column 1
+      is deliberately wider and carries zero location copy — the brief is
+      explicit that the agency's México + Estados Unidos reach should
+      never read as scoped to one city. Columns 2-4 are real <nav>
+      landmarks (aria-label carries the same text as their visual title,
+      which is aria-hidden to avoid a second identical accessible name);
+      column 5 mixes two contact links with the same 4 social icons
+      already shipped in site-header's mobile nav panel — same hrefs, same
+      SVG paths, reused verbatim rather than re-sourced, per the brief's
+      own instruction not to fork a second copy of that data.
+    SEO: this is the one footer whose link choices were made with search
+      in mind, not just navigation — every link resolves to a real,
+      crawlable URL (no anchor-only fragment pointing at another page's
+      mid-scroll section), and "Proyectos recientes" exists specifically
+      to push internal-link equity at three deep case-study pages from
+      every single page on the site, not just from /proyectos itself. The
+      matching Organization JSON-LD (name, logo, sameAs, contact point)
+      that makes this footer's own NAP/social data machine-readable lives
+      in each page's <head> — see scripts/lib/seo-schema.mjs — since
+      structured data has no visual footprint of its own.
+    NO JS: unlike every other block on this page, this one ships no
+      footer.js and loads no <script> tag. The brief is explicit that the
+      footer is a static, utilitarian, "constant reference" zone with no
+      scroll-entrance animation and no complex interaction — every control
+      here is a plain <a>, every hover is plain CSS (:hover/:focus-visible)
+      — so there is nothing for a script to do. Shipping an empty file just
+      to match the pattern would be the exact network-request waste the
+      brief's own performance note argues against.
+    ACCESSIBILITY: heading hierarchy stays local to the footer landmark —
+      <footer> is an implicit contentinfo region, and its own <h2>s do not
+      compete with each page's real content headings above it. The
+      WhatsApp link's aria-label states the number AND that it opens in a
+      new tab; social icons keep their aria-label on the <a> and
+      aria-hidden="true" on the decorative <svg>, exactly like
+      site-header's own social list. Every link has a visible
+      :focus-visible outline against the dark ground.
+    ROUTING NOTE: "Proyectos" and "Contacto" in the Sitio column point at
+      the real proyectos/ and contacto.html pages (not at home-page anchor
+      fragments) now that both exist; "Servicios" still points at
+      index.html#servicios since there is no standalone /servicios index
+      page, only individual pillar pages (already linked directly in the
+      Servicios column) — this matches site-header's own nav exactly.
+      "Aviso de Privacidad" and "Términos y Condiciones" are real
+      placeholder routes (aviso-de-privacidad.html, terminos-y-
+      condiciones.html) that don't resolve to a built page yet, per the
+      brief's explicit instruction not to block on their absence.
+    USAGE — canonical source for this block. This file is written at
+      HOME-PAGE PATH DEPTH (asset/internal links with no "../" prefix,
+      matching index.html and nosotros.html, which sit at the same
+      depth). To use it on a page:
+      1. Link assets/css/tokens.css, then blocks/footer/footer.css.
+      2. Copy the <footer class="cm-footer"> markup below as the last
+         thing inside <body>, immediately after </main> and before any
+         <script> tags.
+      3. On a page one level deeper than the site root (every
+         servicios/<pillar>/ and proyectos/<caso>/ page), prefix every
+         href/src below that points at another site page or a root asset
+         with "../../" — exactly the same adjustment site-header's own
+         canonical markup already needs at that depth. mailto:/https:
+         links (email, WhatsApp, social) need no prefix at any depth.
+      No footer.js to load — see NO JS above.
+  -->
+  <footer class="cm-footer" data-cm-footer>
+    <div class="cm-footer__inner">
+      <div class="cm-footer__cta">
+        <p class="cm-footer__cta-eyebrow">Hablemos</p>
+        <h2 class="cm-footer__cta-title">¿Listos para el siguiente paso de tu marca?</h2>
+        <a class="cm-footer__cta-button" href="../../contacto.html">
+          Cuéntanos tu proyecto
+          <svg class="cm-footer__cta-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M7 17 17 7M9 7h8v8" />
+          </svg>
+        </a>
+      </div>
+
+      <div class="cm-footer__divider" aria-hidden="true"></div>
+
+      <div class="cm-footer__grid">
+        <div class="cm-footer__col cm-footer__col--identity">
+          <a class="cm-footer__logo-link" href="../../index.html" aria-label="Continental Media — ir al inicio">
+            <img
+              class="cm-footer__logo"
+              src="../../assets/images/continental-media-logo-white.png"
+              alt="Continental Media"
+              width="190"
+              height="76"
+              loading="lazy"
+              decoding="async"
+            />
+          </a>
+          <p class="cm-footer__tagline">Agencia de publicidad y comunicación 360°</p>
+        </div>
+
+        <nav class="cm-footer__col" aria-labelledby="cm-footer-site-title">
+          <h2 class="cm-footer__col-title" id="cm-footer-site-title">Sitio</h2>
+          <ul class="cm-footer__link-list">
+            <li><a href="../../nosotros.html">Nosotros</a></li>
+            <li><a href="../../index.html#servicios">Servicios</a></li>
+            <li><a href="../../proyectos/">Proyectos</a></li>
+            <li><a href="../../blog/">Blog</a></li>
+            <li><a href="../../contacto.html">Contacto</a></li>
+          </ul>
+        </nav>
+
+        <nav class="cm-footer__col" aria-labelledby="cm-footer-services-title">
+          <h2 class="cm-footer__col-title" id="cm-footer-services-title">Servicios</h2>
+          <ul class="cm-footer__link-list">
+            <li><a href="../../servicios/marketing-digital/">Marketing Digital</a></li>
+            <li><a href="../../servicios/ai-marketing-solutions/">AI Marketing Solutions</a></li>
+            <li><a href="../../servicios/marketing-tradicional/">Marketing Tradicional</a></li>
+            <li><a href="../../servicios/relaciones-publicas/">Relaciones Públicas</a></li>
+            <li><a href="../../servicios/produccion/">Producción</a></li>
+          </ul>
+        </nav>
+
+        <nav class="cm-footer__col" aria-labelledby="cm-footer-recent-title">
+          <h2 class="cm-footer__col-title" id="cm-footer-recent-title">Proyectos recientes</h2>
+          <ul class="cm-footer__link-list">
+            <li><a href="../../proyectos/camino-real-veracruz/">Camino Real Veracruz</a></li>
+            <li><a href="../../proyectos/bosque-residencial-san-lucas/">Bosque Residencial San Lucas</a></li>
+            <li><a href="../../proyectos/punta-tiburon/">Punta Tiburón</a></li>
+            <li>
+              <a class="cm-footer__link-list-more" href="../../proyectos/">
+                Ver todos los proyectos
+                <svg class="cm-footer__link-list-more-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="M7 17 17 7M9 7h8v8" />
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="cm-footer__col">
+          <h2 class="cm-footer__col-title">Contacto</h2>
+          <ul class="cm-footer__contact-list">
+            <li><a href="mailto:contacto@continentalmedia.com.mx">contacto@continentalmedia.com.mx</a></li>
+            <li>
+              <a
+                href="https://wa.me/522292100926"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="WhatsApp de Continental Media, 229 210 0926, se abre en una nueva pestaña"
+              >
+                229 210 0926
+              </a>
+            </li>
+          </ul>
+
+          <ul class="cm-footer__social-list" aria-label="Redes sociales de Continental Media">
+            <li>
+              <a
+                href="https://www.facebook.com/ContinentalMkt/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Continental Media en Facebook (abre en una pestaña nueva)"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="12" cy="12" r="9" />
+                  <path
+                    d="M13.5 21v-7.2h2.1l.3-2.5h-2.4V9.6c0-.7.2-1.2 1.2-1.2h1.3V6.1c-.3 0-1.3-.1-2.1-.1-2.1 0-3.3 1.2-3.3 3.5v1.9H8.5v2.5h2.1V21"
+                  />
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://www.instagram.com/continental_mkt/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Continental Media en Instagram (abre en una pestaña nueva)"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="3.5" y="3.5" width="17" height="17" rx="4.5" />
+                  <circle cx="12" cy="12" r="4.2" />
+                  <circle class="cm-footer__social-dot" cx="16.9" cy="7.1" r="0.6" />
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://www.youtube.com/channel/UCcsRE-pEJrz0B2Ain6gqWow"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Continental Media en YouTube (abre en una pestaña nueva)"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="2.5" y="5.5" width="19" height="13" rx="3.5" />
+                  <path class="cm-footer__social-dot" d="M10.3 9.3 15.4 12 10.3 14.7Z" />
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://mx.linkedin.com/company/continentalmkt"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Continental Media en LinkedIn (abre en una pestaña nueva)"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="3.5" y="3.5" width="17" height="17" rx="3.5" />
+                  <circle class="cm-footer__social-dot" cx="7.7" cy="8.3" r="1" />
+                  <path d="M7.7 11.2V17" />
+                  <path d="M11.6 17v-3.6c0-1.3.8-2.1 1.9-2.1s1.8.8 1.8 2.1V17M11.6 17v-5.5" />
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="cm-footer__bottom">
+        <p class="cm-footer__copyright">© 2026 Continental Media. Todos los derechos reservados.</p>
+        <ul class="cm-footer__legal-list">
+          <li><a href="../../aviso-de-privacidad.html">Aviso de Privacidad</a></li>
+          <li><a href="../../terminos-y-condiciones.html">Términos y Condiciones</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+  <!-- ===== /FOOTER ===== -->
+
+  <script type="module" src="../../blocks/site-header/site-header.js"></script>
+  <script type="module" src="../../blocks/blog-article/blog-article.js"></script>
+</body>
+</html>

@@ -33,7 +33,7 @@ cruces:
   - G-20
   - G-21
 servicio: ai-marketing-solutions
-status: "En revisión"
+status: Publicado
 ---
 ## De los chatbots de reglas a los agentes con IA en WhatsApp
 
