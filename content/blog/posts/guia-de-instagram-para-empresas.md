@@ -3,7 +3,7 @@ id: G-10
 slug: guia-de-instagram-para-empresas
 tipo: "Guía práctica"
 pilar: P2
-title: "Guía de Instagram para empresas 2026: perfil, Reels, SEO y métricas"
+title: "Guía de Instagram para empresas 2027: perfil, Reels, SEO y métricas"
 metaTitle: "Guía de Instagram para empresas | Continental Media"
 metaDescription: "Cómo optimizar tu perfil de Instagram, usar Reels con criterio, aplicar SEO social y medir lo que de verdad importa. Incluye checklist descargable."
 excerpt: "Instagram cambió varias veces desde la última vez que optimizaste tu perfil. Esta guía reúne lo que de verdad mueve resultado hoy: perfil, Reels, SEO social y las métricas que importan."
@@ -69,7 +69,7 @@ pdf:
         - "¿Qué formato (Reel, carrusel, foto) dio mejor resultado, para repetirlo el mes siguiente?"
 status: "En revisión"
 ---
-## Por qué Instagram sigue siendo relevante para una empresa en 2026
+## Por qué Instagram sigue siendo relevante para una empresa en 2027
 
 Instagram cambió varias veces desde la última vez que muchas empresas revisaron a fondo su perfil: más peso a los Reels, más capacidad de búsqueda dentro de la propia app, y un Explore cada vez más parecido a un motor de descubrimiento que a un simple scroll de fotos de amigos. Lo que no cambió es su utilidad real para una empresa — sigue siendo, para buena parte de las audiencias, el primer lugar donde alguien busca "¿esta marca es real?" antes de decidir comprarle o contratarla.
 
