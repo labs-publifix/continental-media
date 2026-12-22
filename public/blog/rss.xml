@@ -6,23 +6,7 @@
     <atom:link href="https://continentalmedia.com.mx/blog/rss.xml" rel="self" type="application/rss+xml" />
     <description>Artículos y guías prácticas de Continental Media sobre marketing digital, contenido, redes sociales, relaciones públicas e inteligencia artificial.</description>
     <language>es-mx</language>
-    <lastBuildDate>Thu, 24 Dec 2026 12:00:00 GMT</lastBuildDate>
-    <item>
-      <title>Contenido con IA sin sonar genérico: cómo conservar la voz de tu marca</title>
-      <link>https://continentalmedia.com.mx/blog/contenido-con-ia-sin-sonar-generico/</link>
-      <guid isPermaLink="true">https://continentalmedia.com.mx/blog/contenido-con-ia-sin-sonar-generico/</guid>
-      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
-      <description>El contenido generado con IA no suena genérico por culpa de la IA — suena genérico cuando nadie define, de antemano, qué hace que la voz de esa marca sea distinta a cualquier otra.</description>
-      <category>IA aplicada al marketing</category>
-    </item>
-    <item>
-      <title>Guía de Instagram para empresas 2027: perfil, Reels, SEO y métricas</title>
-      <link>https://continentalmedia.com.mx/blog/guia-de-instagram-para-empresas/</link>
-      <guid isPermaLink="true">https://continentalmedia.com.mx/blog/guia-de-instagram-para-empresas/</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Instagram cambió varias veces desde la última vez que optimizaste tu perfil. Esta guía reúne lo que de verdad mueve resultado hoy: perfil, Reels, SEO social y las métricas que importan.</description>
-      <category>Redes sociales y comunidad</category>
-    </item>
+    <lastBuildDate>Tue, 22 Dec 2026 12:00:00 GMT</lastBuildDate>
     <item>
       <title>Agentes de IA en WhatsApp: promesas, límites y casos reales para empresas</title>
       <link>https://continentalmedia.com.mx/blog/agentes-de-ia-en-whatsapp/</link>
@@ -30,6 +14,22 @@
       <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
       <description>El chatbot de reglas de WhatsApp que solo entendía tres palabras clave quedó atrás. Esto es lo que un agente de IA en WhatsApp puede hacer hoy, lo que todavía no, y cómo decidir si tu empresa está lista.</description>
       <category>IA aplicada al marketing</category>
+    </item>
+    <item>
+      <title>Contenido con IA sin sonar genérico: cómo conservar la voz de tu marca</title>
+      <link>https://continentalmedia.com.mx/blog/contenido-con-ia-sin-sonar-generico/</link>
+      <guid isPermaLink="true">https://continentalmedia.com.mx/blog/contenido-con-ia-sin-sonar-generico/</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+      <description>El contenido generado con IA no suena genérico por culpa de la IA — suena genérico cuando nadie define, de antemano, qué hace que la voz de esa marca sea distinta a cualquier otra.</description>
+      <category>IA aplicada al marketing</category>
+    </item>
+    <item>
+      <title>Guía de Instagram para empresas 2027: perfil, Reels, SEO y métricas</title>
+      <link>https://continentalmedia.com.mx/blog/guia-de-instagram-para-empresas/</link>
+      <guid isPermaLink="true">https://continentalmedia.com.mx/blog/guia-de-instagram-para-empresas/</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Instagram cambió varias veces desde la última vez que optimizaste tu perfil. Esta guía reúne lo que de verdad mueve resultado hoy: perfil, Reels, SEO social y las métricas que importan.</description>
+      <category>Redes sociales y comunidad</category>
     </item>
     <item>
       <title>Cómo crear un calendario de contenido para redes sociales (con plantilla de 12 meses)</title>

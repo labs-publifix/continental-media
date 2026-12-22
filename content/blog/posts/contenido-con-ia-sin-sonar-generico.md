@@ -17,8 +17,8 @@ secondaryKeywords:
   - "voz de marca con inteligencia artificial"
   - "evitar contenido genérico con ia"
 author: pepe-bermudez
-publishDate: 2026-12-24
-updateDate: 2026-12-24
+publishDate: 2026-12-22
+updateDate: 2026-12-22
 faqs:
   - q: "¿Por qué el contenido hecho con IA suena genérico?"
     a: "No es un límite inevitable de la tecnología — es lo que pasa cuando el primer borrador que genera la IA se publica casi sin cambios, sin ejemplos reales de la marca, sin datos verificados y sin ajustar el tono a algo más específico que \"profesional y amigable\". Un sistema de IA generativa, sin dirección concreta, tiende a producir la versión más probable y promedio de una respuesta — exactamente lo contrario de una voz distintiva."

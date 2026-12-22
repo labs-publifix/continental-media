@@ -17,8 +17,8 @@ secondaryKeywords:
   - "cómo optimizar instagram para negocios"
   - "SEO en Instagram"
 author: pepe-bermudez
-publishDate: 2026-12-23
-updateDate: 2026-12-23
+publishDate: 2026-12-22
+updateDate: 2026-12-22
 faqs:
   - q: "¿Cada cuánto debo publicar en Instagram?"
     a: "No hay una frecuencia universal — lo que importa más que el número es la consistencia: una frecuencia que puedas sostener todos los meses sin bajar la calidad. Es mejor publicar menos veces con contenido bien pensado que prometerte una frecuencia alta que abandonas después de tres semanas."
