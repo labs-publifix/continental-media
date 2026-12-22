@@ -67,7 +67,7 @@ pdf:
         - "¿Qué publicación tuvo más guardados o compartidos, no solo más likes?"
         - "¿Cuántos clics reales recibió el enlace de tu bio este mes?"
         - "¿Qué formato (Reel, carrusel, foto) dio mejor resultado, para repetirlo el mes siguiente?"
-status: "En revisión"
+status: Publicado
 ---
 ## Por qué Instagram sigue siendo relevante para una empresa en 2027
 
